@@ -15,8 +15,14 @@ main {
   padding: 0;
   display: grid;
   gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
 }
+/*Téléphone → 1 colonne/Tablette → 2 colonnes/Grand écran → plusieurs colonnes*/
 
 .carte {
-
+  background-color: white;
+  border: 2px solid #ffd6e7;
+  border-radius: 1rem;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
 }

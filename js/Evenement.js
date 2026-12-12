@@ -23,9 +23,9 @@ class Evenement {
     return `
       <li class="carte">
         <h3>${this.nom}</h3>
-        <p>${this.gout}</p>
-        <p>${this.texture}</p>
-        <p>${this.acidite}</p>
+       <p><strong>Goût :</strong> ${this.gout}</p>
+       <p><strong>Texture :</strong> ${this.texture}</p>
+       <p><strong>Acidité :</strong> ${this.acidite}</p>
         </li>`;
   }
 }
